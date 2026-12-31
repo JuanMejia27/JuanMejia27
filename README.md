@@ -7,9 +7,7 @@ Estoy enfocando mi carrera en el desarrollo de aplicaciones.
 PHP · JavaScript · Python · Java · MySQL · SQL Server · Git
 
 ## Proyectos destacados
-- **[Nombre]**: qué problema resuelve y con qué está hecho.
-- **[Nombre]**: qué problema resuelve y con qué está hecho.
-
+ERSOF - Proyecto de ERP para administracion de tiendas, almacen, coontrol de inventarios, ventas, distribucion, control de personal y finazas
 ## Actualmente aprendiendo
 Python avanzado · Inglés para el desarrollo profesional
 
